@@ -1,4 +1,6 @@
-# Tic-Tac-Toe — The small game, taken seriously
+<p align="center">
+  <img src=".github/readme-banner.svg" alt="Tic-Tac-Toe banner" width="100%">
+</p>
 
 Tic-Tac-Toe is a game prototype that takes the small game seriously, on 3x3 and 4x4 boards.
 
