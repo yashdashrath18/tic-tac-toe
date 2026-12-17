@@ -23,6 +23,10 @@ Working prototype, built November 2026. A signed Android APK of this game also e
 
 17 Dec 2026: win/draw edge-case tests added locally, 26 of 26 Jest tests pass, typecheck clean. Final-move win beats draw, double diagonal, 4x4 anti-diagonal and full-board draw covered. No analytics or network calls, no Android permissions declared.
 
+## Privacy and trust
+
+Checked 17 Dec 2026 against the local build: no analytics, tracking or ads SDKs, no network calls, and no Android permissions declared. Game state is stored only on the device. There is no account, payment, cookie or email signup in this offline game, so refund, cookie, unsubscribe and account-deletion policies are non-applicable rather than invented.
+
 ## Showcase only
 
 This repository is a showcase. It contains no source code and no build files, and nothing here is open source. The screenshot(s) above are showcase images only. See NOTICE.md.
